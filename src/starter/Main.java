@@ -1,5 +1,7 @@
 package starter;
+import java.util.HashSet;
 import java.util.Scanner;
+import java.util.Set;
 
 public class Main {
 
@@ -84,21 +86,81 @@ public class Main {
 //		System.out.println(y[4]);
 		
 		//For loops: it's repeating the certain values until the condition is met
-		int rows = 5; // Height of the triangle
-
-        for (int i = 1; i <= rows; i++) {
-            // Inner loop 1: Prints leading spaces to center the stars
-            for (int j = 1; j <= rows - i; j++) {
-                System.out.print(" ");
-            }
-            // Inner loop 2: Prints the stars for the current row
-            for (int k = 1; k <= (2 * i - 1); k++) {
-                System.out.print("*");
-            }
-            // Moves to the next line after completing the row
-            System.out.println();
-        }
+//		int rows = 5; // Height of the triangle
+//
+//        for (int i = 1; i <= rows; i++) {
+//            // Inner loop 1: Prints leading spaces to center the stars
+//            for (int j = 1; j <= rows - i; j++) {
+//                System.out.print(" ");
+//            }
+//            // Inner loop 2: Prints the stars for the current row
+//            for (int k = 1; k <= (2 * i - 1); k++) {
+//                System.out.print("*");
+//            }
+//            // Moves to the next line after completing the row
+//            System.out.println();
+//        }
+//        
+//        int[] arr = {3, 4, 4, 8, 9 ,6 };
+//        String[] names = new String[5];
+        
+//        int count = 0;
+//        for(int element:arr) {
+//        	System.out.println(element + " " + count);
+//        	count++;
+//        }
+        
+//        Scanner sc = new Scanner(System.in);
+//        for(int i = 0; i < names.length; i++) {
+//        	System.out.print("Input: ");
+//        	String input = sc.nextLine();
+//        	
+//        	names[i] = input;
+//        }
+//        
+//        for(String n:names) {
+//        	System.out.println(n);
+//        	if(n.equals("Tim")) {
+//        		break;
+//        	}
+//        }
 		
+		//While loops
+//		Scanner sc = new Scanner(System.in);
+//		System.out.print("Type a number: ");
+//		int x ;
+		
+//		int count = 0;
+//		while( x != 10) {
+//			System.out.println("Type 10...");
+//			System.out.println("Type a number: ");
+//			x = sc.nextInt();
+//			count ++;
+//		}
+//		System.out.println("You tried " + count + " times");
+		
+//		do {
+//			System.out.print("Type a number: ");
+//			x = sc.nextInt(); 
+//		} while(x != 10);
+
+		// sets and lists: it is the collection of the unordered elements that are unique
+		
+		Set<Integer> t = new HashSet<Integer>();
+		t.add(4);
+		t.add(9);
+		t.add(8);
+		t.add(7);
+		t.remove(8);
+		
+		t.clear();
+		t.isEmpty();
+		
+		boolean x = t.contains(7);
+		
+		
+		
+		System.out.println(t);
 		
 		
 		}
